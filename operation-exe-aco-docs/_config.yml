@@ -1,0 +1,5 @@
+title: Operation EXE ACO
+description: Retail ACO for collectibles — Pokémon TCG, Labubu, Hot Wheels, and more.
+remote_theme: pages-themes/cayman@v0.2.0
+plugins:
+  - jekyll-remote-theme
